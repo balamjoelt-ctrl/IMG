@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IGM - Instrumentos Musicales</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0d0d0d;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: scale(1.02);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-content h2 {
+            font-size: 22px;
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .product-content p {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .sku {
+            margin: 10px 0;
+            color: #777;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 18px;
+            color: #e63946;
+            font-weight: bold;
+            margin: 10px 0 20px 0;
+        }
+
+        .buy-button {
+            display: inline-block;
+            background-color: #0d0d0d;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .buy-button:hover {
+            background-color: #444;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #0d0d0d;
+            color: #fff;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>IGM - Instrumentos Musicales</h1>
+    </header>
+
+    <div class="products-container">
+        
+        <!-- Producto 1 -->
+        <div class="product-card">
+            <img src="guitarra.jpeg" alt="Guitarra Eléctrica Yamaha Pacifica 012" class="product-image">
+            <div class="product-content">
+                <h2>Guitarra Eléctrica Yamaha Pacifica 012</h2>
+                <p><strong>Precio en México:</strong> alrededor de los $5,550 a $5,999 MXN</p>
+                <p><strong>Descripción:</strong> Es una guitarra eléctrica ideal para principiantes debido a su excelente relación calidad-precio, facilidad de ejecución y versatilidad sonora. Permite tocar géneros como rock, pop, blues y metal. Cuenta con cuerpo de aliso o agathis, mástil de arce, diapasón de palisandro y configuración de pastillas HSS (Humbucker + 2 Single-coil).</p>
+                <p class="sku">SKU: GUI-EYPBATR-012</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="product-card">
+            <img src="guitarraacu.jpeg" alt="Guitarra Acústica Yamaha F310" class="product-image">
+            <div class="product-content">
+                <h2>Guitarra Acústica Yamaha F310</h2>
+                <p><strong>Precio en México:</strong> alrededor de los $5,500 MXN</p>
+                <p><strong>Descripción:</strong> Popular entre principiantes, la Yamaha F310 ofrece una excelente relación calidad-precio. Su diseño tipo dreadnought brinda un sonido rico y equilibrado, y su mástil delgado con escala de 634 mm proporciona comodidad al tocar.</p>
+                <p class="sku">SKU: GUI-AYACAER-F310</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="product-card">
+            <img src="violin.jpeg" alt="Violín Cervini HV-150" class="product-image">
+            <div class="product-content">
+                <h2>Violín Cervini HV-150</h2>
+                <p><strong>Precio en México:</strong> entre $3,460 MXN y $4,610 MXN</p>
+                <p><strong>Descripción:</strong> Diseñado para principiantes, el violín Cervini HV-150 está hecho con cuerpo de abeto sólido y arce tallado a mano, ofreciendo un sonido cálido y resonante. Incluye arco de madera, resina y estuche, listo para tocar.</p>
+                <p class="sku">SKU: VIO-MCNOMIA-150 3/4</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="product-card">
+            <img src="ukelele.jpeg" alt="Ukelele de Piña de Madera Natural" class="product-image">
+            <div class="product-content">
+                <h2>Ukelele de Piña de Madera Natural</h2>
+                <p><strong>Precio en México:</strong> entre $500 MXN y $1,500 MXN</p>
+                <p><strong>Descripción:</strong> Este ukelele combina una excelente calidad de sonido con una estética única. Perfecto tanto para principiantes como para músicos experimentados, ofrece un tono cálido y una apariencia tropical distintiva.</p>
+                <p class="sku">SKU: UKE-MDNAT-001</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="product-card">
+            <img src="sep.jpeg" alt="Contrabajo Acústico Cremona SB3 3/4" class="product-image">
+            <div class="product-content">
+                <h2>Contrabajo Acústico Cremona SB3 3/4</h2>
+                <p><strong>Precio:</strong> $30,590.00 MXN (sujeto a disponibilidad)</p>
+                <p><strong>Descripción:</strong> Contrabajo de tamaño 3/4 ideal para estudiantes. Su tapa de abeto tallada a mano y cuerpo de arce brindan un sonido resonante y enfocado. Incluye funda de nailon resistente y cuerdas Anton Breton. Ideal para principiantes y avanzados.</p>
+                <p class="sku">SKU: CON-CRC-SB3 3/4</p>
+                <a href="#" class="buy-button">Agregar al carrito</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 IGM Instrumentos Musicales. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
